@@ -1,0 +1,30 @@
+[
+    {
+        "id":0,
+        "name": "samplePromt",
+        "desc": "a wonderful description of the situation, probably ending in 'Do you?'",
+        "options":[
+            {
+                "option1Desc": "An option that the player has to do in the situation",
+                "cost":[
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-subtractInfluence"},
+                    {"resouceName": "dummyResource-gold", "resourseValue": "dummyCost-goldValue"},
+                    {"resouceName": "dummyResource-food", "resourseValue": "dummyCost-foodVale"}
+                ],
+                "gains":[
+                    {"resouceName": "dummyResource-victorypoint", "resourseValue": "dummyCost-gainVP"},
+                    {"resouceName": "dummyResource-factionAstanding", "resourseValue": "dummyCost-positiveStanding"},
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-positiveInfluence"}
+                ],
+                "losses":[
+                    {"resouceName": "dummyResource-FactionInfluence", "resourseValue": "dummyCost-negativeinfluence"},
+                    {"resouceName": "dummyResource-Army", "resourseValue": "dummyCost - destroyExtraArmy"},
+                    {"resouceName": "dummyResource-KeyItem", "resourseValue": "dummyCost-KeyItemID"}
+                ]
+            }
+        ]
+    },
+    {
+
+    }
+]
