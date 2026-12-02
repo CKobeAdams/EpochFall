@@ -21,10 +21,25 @@
                     {"resouceName": "dummyResource-Army", "resourseValue": "dummyCost - destroyExtraArmy"},
                     {"resouceName": "dummyResource-KeyItem", "resourseValue": "dummyCost-KeyItemID"}
                 ]
+            },
+            {
+                "option1Desc": "An option that the player has to do in the situation",
+                "cost":[
+                ],
+                "gains":[
+                    {"resouceName": "dummyResource-victorypoint", "resourseValue": "dummyCost-gainVP"},
+                    {"resouceName": "dummyResource-factionAstanding", "resourseValue": "dummyCost-positiveStanding"},
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-positiveInfluence"}
+                ],
+                "losses":[
+                    {"resouceName": "dummyResource-FactionInfluence", "resourseValue": "dummyCost-negativeinfluence"},
+                    {"resouceName": "dummyResource-Army", "resourseValue": "dummyCost - destroyExtraArmy"},
+                    {"resouceName": "dummyResource-KeyItem", "resourseValue": "dummyCost-KeyItemID"}
+                ]
             }
         ]
     },
     {
-
+        
     }
 ]

@@ -8,4 +8,5 @@ public class ActivePrompt : ScriptableObject
     public (string resource, int value)[] cost;
     public (string resource, int value)[] gains;
     public (string resource, int value)[] losses;
+    public float decisionTimer;
 }
