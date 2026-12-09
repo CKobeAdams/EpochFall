@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[System.Serializable]
 public class PromptOptions : MonoBehaviour
 {
     public (string resource, int value)[] cost;
