@@ -7,9 +7,22 @@
             {
                 "option1Desc": "An option that the player has to do in the situation",
                 "cost":[
-                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-subtractInfluence"},
+                    {"resouceName": "dummyResource-influence", "resourseValue": 3},
                     {"resouceName": "dummyResource-gold", "resourseValue": "dummyCost-goldValue"},
                     {"resouceName": "dummyResource-food", "resourseValue": "dummyCost-foodVale"}
+                ],
+                "gains":[
+                    {"resouceName": "dummyResource-victorypoint", "resourseValue": "dummyCost-gainVP"},
+                    {"resouceName": "dummyResource-factionAstanding", "resourseValue": "dummyCost-positiveStanding"},
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-positiveInfluence"}
+                ],
+                "losses":[
+                    
+                ]
+            },
+            {
+                "optionDesc": "An option that the player has to do in the situation",
+                "cost":[
                 ],
                 "gains":[
                     {"resouceName": "dummyResource-victorypoint", "resourseValue": "dummyCost-gainVP"},
@@ -23,8 +36,11 @@
                 ]
             },
             {
-                "option1Desc": "An option that the player has to do in the situation",
+                "optionDesc": "An option that the player has to do in the situation",
                 "cost":[
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-subtractInfluence"},
+                    {"resouceName": "dummyResource-gold", "resourseValue": "dummyCost-goldValue"},
+                    {"resouceName": "dummyResource-food", "resourseValue": "dummyCost-foodVale"}
                 ],
                 "gains":[
                     {"resouceName": "dummyResource-victorypoint", "resourseValue": "dummyCost-gainVP"},
@@ -40,6 +56,59 @@
         ]
     },
     {
-        
+        "id":1,
+        "name": "samplePromt 2",
+        "desc": "A second sample prompt to knock your soxs off 'Do you?'",
+        "options":[
+            {
+                "option1Desc": "An option that the player has to do in the situation",
+                "cost":[
+                    {"resouceName": "dummyResource-influence", "resourseValue": 3},
+                    {"resouceName": "dummyResource-gold", "resourseValue": "dummyCost-goldValue"},
+                    {"resouceName": "dummyResource-food", "resourseValue": "dummyCost-foodVale"}
+                ],
+                "gains":[
+                    {"resouceName": "dummyResource-victorypoint", "resourseValue": "dummyCost-gainVP"},
+                    {"resouceName": "dummyResource-factionAstanding", "resourseValue": "dummyCost-positiveStanding"},
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-positiveInfluence"}
+                ],
+                "losses":[
+                    
+                ]
+            },
+            {
+                "optionDesc": "An option that the player has to do in the situation",
+                "cost":[
+                ],
+                "gains":[
+                    {"resouceName": "dummyResource-victorypoint", "resourseValue": "dummyCost-gainVP"},
+                    {"resouceName": "dummyResource-factionAstanding", "resourseValue": "dummyCost-positiveStanding"},
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-positiveInfluence"}
+                ],
+                "losses":[
+                    {"resouceName": "dummyResource-FactionInfluence", "resourseValue": "dummyCost-negativeinfluence"},
+                    {"resouceName": "dummyResource-Army", "resourseValue": "dummyCost - destroyExtraArmy"},
+                    {"resouceName": "dummyResource-KeyItem", "resourseValue": "dummyCost-KeyItemID"}
+                ]
+            },
+            {
+                "optionDesc": "An option that the player has to do in the situation",
+                "cost":[
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-subtractInfluence"},
+                    {"resouceName": "dummyResource-gold", "resourseValue": "dummyCost-goldValue"},
+                    {"resouceName": "dummyResource-food", "resourseValue": "dummyCost-foodVale"}
+                ],
+                "gains":[
+                    {"resouceName": "dummyResource-victorypoint", "resourseValue": "dummyCost-gainVP"},
+                    {"resouceName": "dummyResource-factionAstanding", "resourseValue": "dummyCost-positiveStanding"},
+                    {"resouceName": "dummyResource-influence", "resourseValue": "dummyCost-positiveInfluence"}
+                ],
+                "losses":[
+                    {"resouceName": "dummyResource-FactionInfluence", "resourseValue": "dummyCost-negativeinfluence"},
+                    {"resouceName": "dummyResource-Army", "resourseValue": "dummyCost - destroyExtraArmy"},
+                    {"resouceName": "dummyResource-KeyItem", "resourseValue": "dummyCost-KeyItemID"}
+                ]
+            }
+        ]
     }
 ]

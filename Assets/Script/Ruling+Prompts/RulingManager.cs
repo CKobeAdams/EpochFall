@@ -1,11 +1,13 @@
 using UnityEngine;
+using System.IO;
 
 public class RulingManager : MonoBehaviour
 {
     public static RulingManager instance;
 
     public Prompts prompts;
-    private string promptsJSON = "prompts.cs";
+    private string promptsJSON = "./Assets/Script/Ruling+Prompts/prompts.json";
+    private string promptsJSONtext;
 
     void Awake()
     {
@@ -15,7 +17,9 @@ public class RulingManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        prompts = JsonUtility.FromJson<Prompts>(promptsJSON);
+        promptsJSONtext = System.IO.File.ReadAllText(promptsJSON);
+        prompts = JsonUtility.FromJson<Prompts>("{\"prompts\":"+promptsJSONtext+"}");
+        Debug.Log(prompts.promptsList.Length);
     }
 
     // Update is called once per frame

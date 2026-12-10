@@ -24,7 +24,7 @@ public class GeneralGameManager : MonoBehaviour
     void Start()
     {
         //grab all of the prompts from the json file
-        Debug.Log("Starting the things");
+        
     }
 
     // Update is called once per frame
@@ -33,13 +33,13 @@ public class GeneralGameManager : MonoBehaviour
         //Do prompt and Ruling scene things
         if (promptOnCooldown)
         {
-            Debug.Log("PromptOnCooldown");
+            
             //when the prompts are on cooldown, get the timer to subtract\
             //flip the variable and reset the countDown when the timer is up
             promptCooldownCountdown -= Time.deltaTime;
             if(promptCooldownCountdown <= 0)
             {
-                Debug.Log("Prompt is Off Cooldown");
+                
                 promptOnCooldown = false;
                 promptCooldownCountdown = cooldownForNewPromp;
             }
@@ -61,13 +61,13 @@ public class GeneralGameManager : MonoBehaviour
                     //put the prompt on cooldown
 
                     RulingManager.instance.CreateNewPrompt();
-                    Debug.Log("Making a new Prompt");
+                    
                     promptOnCooldown = true;
                     
                 }
                 else
                 {
-                    Debug.Log("failed prompt");
+                    
                 }
                     promptCheckCountdown = timeBetweenChecks;
             }

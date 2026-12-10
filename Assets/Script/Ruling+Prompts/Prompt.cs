@@ -2,7 +2,7 @@ using UnityEngine;
 using System.Collections.Generic;
 
 [System.Serializable]
-public class Prompt : MonoBehaviour
+public class Prompt
 {
     
     public string promptName;
