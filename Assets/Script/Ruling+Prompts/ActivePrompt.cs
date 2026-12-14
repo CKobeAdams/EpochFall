@@ -6,6 +6,6 @@ public class ActivePrompt : ScriptableObject
 {
     public string promptName;
     public string promptDescription;
-    public List<PromptOptions> optionsList;
+    public PromptOptions[] optionsList;
     public float decisionTimer;
 }

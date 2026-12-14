@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 15668016}
   - component: {fileID: 15668015}
   - component: {fileID: 15668017}
+  - component: {fileID: 15668018}
   m_Layer: 0
   m_Name: General Manager
   m_TagString: Untagged
@@ -181,6 +182,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e0984fa5e605fc4196044e96ac305e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RulingManager
+  prompts:
+    promptsList: []
+  activePrompt: {fileID: 0}
+--- !u!114 &15668018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15668014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41088b62de15762419d949d2afef3fa4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIManager
 --- !u!1 &635109090
 GameObject:
   m_ObjectHideFlags: 0
@@ -479,7 +495,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1334349864}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 15668014}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1334349864
 MonoBehaviour:
   m_ObjectHideFlags: 0

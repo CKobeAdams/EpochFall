@@ -5,7 +5,7 @@
         "desc": "a wonderful description of the situation, probably ending in 'Do you?'",
         "options":[
             {
-                "option1Desc": "An option that the player has to do in the situation",
+                "optionDesc": "An option that the player has to do in the situation",
                 "cost":[
                     {"resouceName": "dummyResource-influence", "resourseValue": 3},
                     {"resouceName": "dummyResource-gold", "resourseValue": "dummyCost-goldValue"},
@@ -61,7 +61,7 @@
         "desc": "A second sample prompt to knock your soxs off 'Do you?'",
         "options":[
             {
-                "option1Desc": "An option that the player has to do in the situation",
+                "optionDesc": "An option that the player has to do in the situation",
                 "cost":[
                     {"resouceName": "dummyResource-influence", "resourseValue": 3},
                     {"resouceName": "dummyResource-gold", "resourseValue": "dummyCost-goldValue"},

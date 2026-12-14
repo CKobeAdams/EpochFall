@@ -30,16 +30,21 @@ public class GeneralGameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        PromptAndRulingChecks();
+    }
+
+    private void PromptAndRulingChecks()
+    {
         //Do prompt and Ruling scene things
         if (promptOnCooldown)
         {
-            
+
             //when the prompts are on cooldown, get the timer to subtract\
             //flip the variable and reset the countDown when the timer is up
             promptCooldownCountdown -= Time.deltaTime;
-            if(promptCooldownCountdown <= 0)
+            if (promptCooldownCountdown <= 0)
             {
-                
+
                 promptOnCooldown = false;
                 promptCooldownCountdown = cooldownForNewPromp;
             }
@@ -51,25 +56,25 @@ public class GeneralGameManager : MonoBehaviour
             //if there isn't a new prompt, reset the timer to timeBetweenChecks and try again
             //if there is a new prompt 
 
-            if(promptCheckCountdown<=0)
+            if (promptCheckCountdown <= 0)
             {
                 //roll for a chance at the new prompt
                 //if yes pick it and hand it over to the ruling scene
-                if(Random.value<=chanceForNewPrompt)
+                if (Random.value <= chanceForNewPrompt)
                 {
                     //make the new prompt
                     //put the prompt on cooldown
-
+                    
                     RulingManager.instance.CreateNewPrompt();
-                    
+
                     promptOnCooldown = true;
-                    
+
                 }
                 else
                 {
-                    
+
                 }
-                    promptCheckCountdown = timeBetweenChecks;
+                promptCheckCountdown = timeBetweenChecks;
             }
             else
             {

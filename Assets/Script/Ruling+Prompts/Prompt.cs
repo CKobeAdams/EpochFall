@@ -5,9 +5,9 @@ using System.Collections.Generic;
 public class Prompt
 {
     
-    public string promptName;
-    public string promptDescription;
-    public List<PromptOptions> optionsList;
+    public string name;
+    public string desc;
+    public PromptOptions[] options;
 
     //How long the player has to make a decision on an issue after being alerted
     public float decisionTimer = 20f;
@@ -20,7 +20,7 @@ public class Prompt
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        optionsList = new List<PromptOptions>();
+        
     }
 
     // Update is called once per frame
@@ -40,13 +40,19 @@ public class Prompt
 
     public void TransferPromptToSO()
     {
-        active.promptName = promptName;
-        active.promptDescription = promptDescription;
-        active.optionsList = optionsList;
+        active.promptName = name;
+        active.promptDescription = desc;
+        active.optionsList = options;
+        active.decisionTimer = decisionTimer;
     }
 
     public void startDecisionTimer()
     {
         timerStart = true;
+    }
+
+    public void SetActivePromptVariable(ActivePrompt scripObject)
+    {
+
     }
 }
