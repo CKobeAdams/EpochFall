@@ -11,6 +11,7 @@ public class GeneralGameManager : MonoBehaviour
     private bool promptOnCooldown = false;
     [Space(20)]
 
+
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

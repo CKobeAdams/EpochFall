@@ -2,11 +2,14 @@ using UnityEngine;
 using System.IO;
 using System.Collections.Generic;
 using System;
+using UnityEngine.Events;
 
 public class RulingManager : MonoBehaviour
 {
     public static RulingManager instance;
 
+    public UnityEvent EmptyPromptQueue = new UnityEvent();
+    public UnityEvent PopulatedPromptQueue = new UnityEvent();
 
     private Queue<Prompt> promptQueue;
 
@@ -47,7 +50,10 @@ public class RulingManager : MonoBehaviour
     
     public void CreateNewPrompt()
     {
-        
+        if(promptQueue.Count == 0)
+        {
+            PopulatedPromptQueue?.Invoke();
+        }
         //this will make a new prompt and add it to the queue of prompts
         //Maybe needs to be filtered for the promprs that are actually playable/usable/available
         float totalPromptsLength = prompts.promptsList.Length;
@@ -72,6 +78,10 @@ public class RulingManager : MonoBehaviour
     {
 
         promptQueue.Dequeue().TransferPromptToSO();
+        if(promptQueue.Count == 0)
+        {
+            EmptyPromptQueue?.Invoke();
+        }
     }
 }
 
