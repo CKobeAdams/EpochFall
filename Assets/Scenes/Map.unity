@@ -182,6 +182,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e0984fa5e605fc4196044e96ac305e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RulingManager
+  EmptyPromptQueue:
+    m_PersistentCalls:
+      m_Calls: []
+  PopulatedPromptQueue:
+    m_PersistentCalls:
+      m_Calls: []
   prompts:
     promptsList: []
   activePrompt: {fileID: 0}
@@ -197,6 +203,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41088b62de15762419d949d2afef3fa4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
+  rulingButton: {fileID: 0}
 --- !u!1 &635109090
 GameObject:
   m_ObjectHideFlags: 0
@@ -496,13 +503,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 15668014}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 15668017}
+        m_TargetAssemblyTypeName: RulingManager, Assembly-CSharp
+        m_MethodName: PopToActivePrompt
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
